@@ -89,22 +89,7 @@ function App() {
               <h1 className="neon-text">Please be my forever! ❤️</h1>
               
               {/* PINK THEMED BUTTON */}
-              <button 
-                className="btn" 
-                onClick={() => setShowGame(true)}
-                style={{
-                  marginTop: '20px',
-                  backgroundColor: '#ff4d88', // Pink to match theme
-                  color: 'white',
-                  border: '2px solid white',
-                  fontSize: '1.2rem',
-                  padding: '10px 20px',
-                  borderRadius: '30px',
-                  boxShadow: '0 5px 15px rgba(255, 77, 136, 0.4)'
-                }}
-              >
-                Let's Play a Game! 🎮
-              </button>
+              
             </div>
           )
         )}
